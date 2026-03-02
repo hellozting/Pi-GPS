@@ -1,0 +1,35 @@
+{
+  "title": "Pi-GPS Geometry3K Test Dataset",
+  "id": "YOUR_KAGGLE_USERNAME/pigps-geometry3k",
+  "licenses": [
+    {
+      "name": "CC0-1.0"
+    }
+  ],
+  "keywords": [
+    "geometry",
+    "math",
+    "multiple choice",
+    "nlp",
+    "computer vision"
+  ],
+  "collaborators": [],
+  "data": [
+    {
+      "description": "Pi-GPS test problems with diagram logic forms, disambiguated text logic forms, and theorem sequences. Ground truth choices and answers from Geometry3K.",
+      "name": "pigps_test.csv",
+      "totalBytes": 0,
+      "columns": [
+        {"name": "id",                   "description": "Problem ID (2401-3001)"},
+        {"name": "problem_text",         "description": "Natural language problem statement"},
+        {"name": "choices",              "description": "JSON list of choice strings, e.g. [\"A: 12\", \"B: 16\", ...]"},
+        {"name": "precise_values",       "description": "JSON list of float values for each choice"},
+        {"name": "answer_letter",        "description": "Ground truth answer letter (A/B/C/D)"},
+        {"name": "answer_value",         "description": "Numerical value of the correct choice"},
+        {"name": "diagram_logic_forms",  "description": "JSON list of Pi-GPS diagram logic forms"},
+        {"name": "text_logic_forms",     "description": "JSON list of Pi-GPS disambiguated text logic forms"},
+        {"name": "theorem_sequence",     "description": "JSON list of theorem indices predicted by LLM"}
+      ]
+    }
+  ]
+}
